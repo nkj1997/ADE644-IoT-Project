@@ -1,0 +1,4 @@
+#pragma once
+
+#define APP_KEY "YOUR_APP_KEY_HERE"
+#define APP_SECRET "YOUR_APP_SECRET_HERE"
